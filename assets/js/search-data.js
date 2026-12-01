@@ -376,8 +376,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-contextor-was-accepted-by-the-international-conference-on-machine-learning-2026",
-          title: 'CONTEXTOR was accepted by the International Conference on Machine Learning 2026.',
+            },},{id: "news-contextor-contextualized-high-order-contrastive-learning-was-accepted-by-the-international-conference-on-machine-learning-2026",
+          title: '“CONTEXTOR: Contextualized High-order Contrastive Learning” was accepted by the International Conference on Machine...',
           description: "",
           section: "News",},{id: "news-a-unified-reconstruction-method-with-multi-scale-feature-fusion-for-multi-category-3d-anomaly-detection-was-accepted-by-neural-networks",
           title: '“A Unified Reconstruction Method with Multi-scale Feature Fusion for Multi-category 3D Anomaly Detection”...',
