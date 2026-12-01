@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-BinaryAD was accepted by Pattern Recognition.
+"BinaryAD: Efficient Image Anomaly Detection via Binarized Representations" was accepted by Pattern Recognition.
