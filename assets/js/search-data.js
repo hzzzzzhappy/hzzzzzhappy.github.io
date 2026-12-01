@@ -392,7 +392,7 @@ ninja.data = [{
           title: 'IRM3D-AD was accepted by IEEE Transactions on Artificial Intelligence.',
           description: "",
           section: "News",},{id: "news-mvfm-3dad-multi-view-flow-matching-for-3d-anomaly-detection-via-density-proxy-estimation-was-accepted-by-the-international-conference-on-image-and-graphics-2026-congratulations-to-liangwei-li-on-receiving-a-best-paper-nomination",
-          title: '“MVFM-3DAD: Multi-view Flow Matching for 3D Anomaly Detection via Density Proxy Estimation” was...',
+          title: 'MVFM-3DAD: Multi-view Flow Matching for 3D Anomaly Detection via Density Proxy Estimation was...',
           description: "",
           section: "News",},{id: "news-iec3d-ad-a-3d-dataset-of-industrial-equipment-components-for-unsupervised-point-cloud-anomaly-detection-was-accepted-by-ieee-transactions-on-circuits-and-systems-for-video-technology",
           title: '“IEC3D-AD: A 3D Dataset of Industrial Equipment Components for Unsupervised Point Cloud Anomaly...',
