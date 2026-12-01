@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-CONTEXTOR was accepted by the International Conference on Machine Learning 2026.
+"CONTEXTOR: Contextualized High-order Contrastive Learning" was accepted by the International Conference on Machine Learning 2026.
