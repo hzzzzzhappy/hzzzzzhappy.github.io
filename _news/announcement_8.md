@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-IEC3D-AD was accepted by IEEE Transactions on Circuits and Systems for Video Technology.
+"IEC3D-AD: A 3D Dataset of Industrial Equipment Components for Unsupervised Point Cloud Anomaly Detection" was accepted by IEEE Transactions on Circuits and Systems for Video Technology.
