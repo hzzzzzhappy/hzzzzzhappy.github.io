@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-MFF-M3AD was accepted by Neural Networks.
+"A Unified Reconstruction Method with Multi-scale Feature Fusion for Multi-category 3D Anomaly Detection" was accepted by Neural Networks.
