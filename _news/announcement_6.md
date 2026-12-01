@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-IRM3D-AD was accepted by IEEE Transactions on Artificial Intelligence.
+"An Information-aware Reconstruction Model for Multi-category 3D Anomaly Detection" was accepted by IEEE Transactions on Artificial Intelligence.
