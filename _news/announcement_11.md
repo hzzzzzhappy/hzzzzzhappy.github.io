@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our survey "3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing" was accepted by the Journal of Intelligent Manufacturing.
+"3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing" was accepted by the Journal of Intelligent Manufacturing.
