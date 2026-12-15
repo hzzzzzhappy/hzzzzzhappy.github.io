@@ -16,12 +16,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-honors",
-          title: "Honors",
+        },{id: "nav-news",
+          title: "News",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/honors/";
+            window.location.href = "/news/";
           },
         },{id: "nav-szu-group",
           title: "SZU Group",
@@ -405,6 +405,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-3d-anomaly-detection-approaches-benchmark-challenges-and-prospects-for-intelligent-manufacturing-was-accepted-by-the-journal-of-intelligent-manufacturing",
           title: '“3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing” was accepted...',
+          description: "",
+          section: "News",},{id: "news-i-m-co-organizing-an-ieee-icme-2027-special-session-on-visual-and-multimodal-anomaly-and-defect-detection-we-welcome-submissions-by-december-30-2026",
+          title: 'I’m co-organizing an IEEE ICME 2027 special session on visual and multimodal anomaly...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
