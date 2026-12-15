@@ -9,6 +9,9 @@
     >
       <table class="table table-sm table-borderless">
         {% assign news = site.news | reverse %}
+        {% if include.exclude_featured %}
+          {% assign news = news | where_exp: 'item', 'item.featured != true' %}
+        {% endif %}
         {% if include.limit and page.announcements.limit %}
           {% assign news_limit = page.announcements.limit %}
         {% else %}
